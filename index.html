@@ -1,0 +1,476 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090909">
+  <title>DARK MATTER — Coffee Experience</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <a href="#home" class="logo">DARK<span>MATTER</span></a>
+
+  <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+
+  <nav class="navigation" id="navigation">
+    <a href="#home">Главная</a>
+    <a href="#about">О нас</a>
+    <a href="#menu">Меню</a>
+    <a href="#gallery">Галерея</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+
+  <button class="header-cart" id="headerCart">Корзина</button>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="eyebrow">COFFEE • ATMOSPHERE • STYLE</p>
+      <h1>БОЛЬШЕ,<br>ЧЕМ ПРОСТО<br><span>КОФЕ.</span></h1>
+      <p class="hero-description">
+        Место, где глубокий вкус встречается с особенной атмосферой.
+        Открой для себя новый уровень кофейной культуры.
+      </p>
+      <div class="hero-buttons">
+        <a href="#menu" class="btn btn-gold">ОТКРЫТЬ МЕНЮ</a>
+        <a href="#about" class="btn btn-outline">НАША ИСТОРИЯ</a>
+      </div>
+    </div>
+
+    <div class="hero-image">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1000&q=85" alt="Кофе">
+      <span class="image-label">THE ART OF COFFEE</span>
+    </div>
+  </section>
+
+  <section class="about section" id="about">
+    <p class="section-label">01 / OUR PHILOSOPHY</p>
+    <div class="about-content">
+      <div>
+        <p class="eyebrow">DARK MATTER EXPERIENCE</p>
+        <h2>НЕ ПРОСТО НАПИТОК.<br><span>ЦЕЛАЯ ФИЛОСОФИЯ.</span></h2>
+      </div>
+      <p>
+        Мы верим, что хороший кофе — это больше, чем вкус.
+        Это атмосфера, детали и моменты, которые хочется запомнить.
+        DARK MATTER создан для тех, кто ценит качество и стиль.
+      </p>
+    </div>
+  </section>
+
+  <section class="menu-section section" id="menu">
+    <p class="section-label">02 / OUR MENU</p>
+
+    <div class="menu-heading">
+      <p class="eyebrow">CHOOSE YOUR MOMENT</p>
+      <h2>НАШЕ <span>МЕНЮ</span></h2>
+      <p>Выбери что-нибудь особенное.</p>
+    </div>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">Всё</button>
+      <button class="filter-btn" data-filter="coffee">Кофе</button>
+      <button class="filter-btn" data-filter="cold">Напитки</button>
+      <button class="filter-btn" data-filter="dessert">Десерты</button>
+    </div>
+
+    <div class="products-grid">
+
+      <article class="product-card" data-category="coffee">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=600&q=85" alt="Эспрессо">
+        </div>
+        <div class="product-info">
+          <h3>Эспрессо</h3>
+          <p>Насыщенный классический кофе.</p>
+          <div class="product-bottom">
+            <strong>35 ₽</strong>
+            <button class="add-cart" data-name="Эспрессо" data-price="35">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="coffee">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1570968915860-54d5c301fa9f?w=600&q=85" alt="Капучино">
+        </div>
+        <div class="product-info">
+          <h3>Капучино</h3>
+          <p>Эспрессо с нежной молочной пеной.</p>
+          <div class="product-bottom">
+            <strong>45 ₽</strong>
+            <button class="add-cart" data-name="Капучино" data-price="45">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="coffee">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=85" alt="Латте">
+        </div>
+        <div class="product-info">
+          <h3>Латте</h3>
+          <p>Мягкий вкус и нежное молоко.</p>
+          <div class="product-bottom">
+            <strong>50 ₽</strong>
+            <button class="add-cart" data-name="Латте" data-price="50">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="coffee">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1551030173-122aabc4489c?w=600&q=85" alt="Американо">
+        </div>
+        <div class="product-info">
+          <h3>Американо</h3>
+          <p>Чистый и сбалансированный вкус.</p>
+          <div class="product-bottom">
+            <strong>40 ₽</strong>
+            <button class="add-cart" data-name="Американо" data-price="40">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="coffee">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=85" alt="Мокачино">
+        </div>
+        <div class="product-info">
+          <h3>Мокачино</h3>
+          <p>Кофе, молоко и шоколад.</p>
+          <div class="product-bottom">
+            <strong>55 ₽</strong>
+            <button class="add-cart" data-name="Мокачино" data-price="55">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="coffee">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1534778101976-62847782c213?w=600&q=85" alt="Флэт уайт">
+        </div>
+        <div class="product-info">
+          <h3>Флэт уайт</h3>
+          <p>Крепкий кофе с бархатным молоком.</p>
+          <div class="product-bottom">
+            <strong>55 ₽</strong>
+            <button class="add-cart" data-name="Флэт уайт" data-price="55">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="cold">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600&q=85" alt="Айс латте">
+        </div>
+        <div class="product-info">
+          <h3>Айс латте</h3>
+          <p>Холодный кофе с молоком и льдом.</p>
+          <div class="product-bottom">
+            <strong>55 ₽</strong>
+            <button class="add-cart" data-name="Айс латте" data-price="55">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="cold">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=600&q=85" alt="Айс американо">
+        </div>
+        <div class="product-info">
+          <h3>Айс американо</h3>
+          <p>Освежающий холодный эспрессо.</p>
+          <div class="product-bottom">
+            <strong>45 ₽</strong>
+            <button class="add-cart" data-name="Айс американо" data-price="45">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="cold">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1685156329025-05cd54c7b348?w=600&q=85" alt="Лимонад">
+        </div>
+        <div class="product-info">
+          <h3>Лимонад</h3>
+          <p>Цитрусовая свежесть и лёд.</p>
+          <div class="product-bottom">
+            <strong>45 ₽</strong>
+            <button class="add-cart" data-name="Лимонад" data-price="45">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="cold">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=85" alt="Мохито">
+        </div>
+        <div class="product-info">
+          <h3>Мохито</h3>
+          <p>Мята, лайм и освежающий вкус.</p>
+          <div class="product-bottom">
+            <strong>50 ₽</strong>
+            <button class="add-cart" data-name="Мохито" data-price="50">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="cold">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1546173159-315724a31696?w=600&q=85" alt="Ягодный микс">
+        </div>
+        <div class="product-info">
+          <h3>Ягодный микс</h3>
+          <p>Яркий ягодный напиток.</p>
+          <div class="product-bottom">
+            <strong>60 ₽</strong>
+            <button class="add-cart" data-name="Ягодный микс" data-price="60">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="cold">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=600&q=85" alt="Айс ти">
+        </div>
+        <div class="product-info">
+          <h3>Айс ти</h3>
+          <p>Холодный чай с лёгкой свежестью.</p>
+          <div class="product-bottom">
+            <strong>40 ₽</strong>
+            <button class="add-cart" data-name="Айс ти" data-price="40">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="dessert">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=600&q=85" alt="Шоколадный торт">
+        </div>
+        <div class="product-info">
+          <h3>Шоколадный торт</h3>
+          <p>Насыщенный шоколадный десерт.</p>
+          <div class="product-bottom">
+            <strong>65 ₽</strong>
+            <button class="add-cart" data-name="Шоколадный торт" data-price="65">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="dessert">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1533134242443-d4fd215305ad?w=600&q=85" alt="Чизкейк">
+        </div>
+        <div class="product-info">
+          <h3>Чизкейк</h3>
+          <p>Нежная сливочная текстура.</p>
+          <div class="product-bottom">
+            <strong>60 ₽</strong>
+            <button class="add-cart" data-name="Чизкейк" data-price="60">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="dessert">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=600&q=85" alt="Круассан">
+        </div>
+        <div class="product-info">
+          <h3>Круассан</h3>
+          <p>Хрустящая золотистая выпечка.</p>
+          <div class="product-bottom">
+            <strong>40 ₽</strong>
+            <button class="add-cart" data-name="Круассан" data-price="40">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product-card" data-category="dessert">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?w=600&q=85" alt="Тирамису">
+        </div>
+        <div class="product-info">
+          <h3>Тирамису</h3>
+          <p>Итальянская классика.</p>
+          <div class="product-bottom">
+            <strong>65 ₽</strong>
+            <button class="add-cart" data-name="Тирамису" data-price="65">В КОРЗИНУ +</button>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="gallery section" id="gallery">
+    <p class="section-label">03 / ATMOSPHERE</p>
+    <div class="menu-heading">
+      <p class="eyebrow">INSIDE DARK MATTER</p>
+      <h2>НАША <span>АТМОСФЕРА</span></h2>
+    </div>
+
+    <div class="gallery-grid">
+      <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=900&q=85" alt="Интерьер кофейни">
+      <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=900&q=85" alt="Приготовление кофе">
+      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=900&q=85" alt="Кофейные зёрна">
+      <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=900&q=85" alt="Атмосфера кофейни">
+    </div>
+  </section>
+
+  <section class="reviews section" id="reviews">
+    <p class="section-label">04 / REVIEWS</p>
+    <div class="menu-heading">
+      <p class="eyebrow">KIND WORDS</p>
+      <h2>МНЕНИЕ <span>ГОСТЕЙ</span></h2>
+      <p>Демонстрационные отзывы для оформления сайта.</p>
+    </div>
+
+    <div class="reviews-grid">
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>Очень приятная атмосфера и отличный кофе. Хочется возвращаться.</p>
+        <h4>Alexander</h4>
+        <span>Демонстрационный отзыв</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>Стильное место, вкусные напитки и уютная обстановка.</p>
+        <h4>Maria</h4>
+        <span>Демонстрационный отзыв</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>Кофе замечательный. Особенно понравился капучино.</p>
+        <h4>Daniel</h4>
+        <span>Демонстрационный отзыв</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★☆</div>
+        <p>Красивый интерьер и большой выбор десертов.</p>
+        <h4>Sofia</h4>
+        <span>Демонстрационный отзыв</span>
+      </article>
+      <article class="review-card">
+        <div class="stars">★★★★★</div>
+        <p>Отличное место для отдыха с чашкой кофе.</p>
+        <h4>Mark</h4>
+        <span>Демонстрационный отзыв</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="contacts section" id="contacts">
+    <p class="section-label">05 / FIND US</p>
+    <p class="eyebrow">YOUR NEXT COFFEE MOMENT</p>
+    <h2>УВИДИМСЯ <span>СКОРО.</span></h2>
+    <p>Загляни к нам за любимым напитком и хорошим настроением.</p>
+    <div class="contact-details">
+      <p>Ежедневно: 08:00 — 22:00</p>
+      <p>Адрес: укажите адрес кофейни</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <a href="#home" class="logo">DARK<span>MATTER</span></a>
+  <p>Больше, чем просто кофе.</p>
+  <div class="footer-links">
+    <a href="#home">Главная</a>
+    <a href="#about">О нас</a>
+    <a href="#menu">Меню</a>
+    <a href="#contacts">Контакты</a>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 DARK MATTER</span>
+    <span>CRAFTED WITH PASSION.</span>
+  </div>
+</footer>
+
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<aside class="cart-panel" id="cartPanel">
+  <div class="cart-header">
+    <h2>ВАША КОРЗИНА</h2>
+    <button id="closeCart">×</button>
+  </div>
+
+  <div class="cart-items" id="cartItems">
+    <p class="empty-cart">Корзина пока пуста.</p>
+  </div>
+
+  <div class="cart-footer">
+    <div class="cart-total">
+      <span>ИТОГО:</span>
+      <strong id="cartTotal">0 ₽</strong>
+    </div>
+    <button id="checkoutButton" class="btn btn-gold checkout-button">ОФОРМИТЬ ЗАКАЗ</button>
+    <p class="cart-note">Демонстрационная корзина. Реальные заказы пока не принимаются.</p>
+  </div>
+</aside>
+
+<!-- CHECKOUT MODAL -->
+<div class="checkout-overlay" id="checkoutOverlay">
+  <div class="checkout-modal">
+    <button class="checkout-close" id="closeCheckout">×</button>
+
+    <p class="section-label">DARK MATTER / ORDER</p>
+    <h2>ОФОРМЛЕНИЕ <span>ЗАКАЗА</span></h2>
+
+    <form id="checkoutForm">
+      <label for="customerName">Ваше имя</label>
+      <input type="text" id="customerName" placeholder="Введите имя" required>
+
+      <label for="customerPhone">Номер телефона</label>
+      <input type="tel" id="customerPhone" placeholder="+7..." required>
+
+      <label for="orderType">Способ получения</label>
+      <select id="orderType" required>
+        <option value="pickup">Самовывоз</option>
+        <option value="delivery">Доставка</option>
+      </select>
+
+      <div id="addressField" hidden>
+        <label for="customerAddress">Адрес доставки</label>
+        <input type="text" id="customerAddress" placeholder="Введите адрес">
+      </div>
+
+      <div class="checkout-summary">
+        <h3>ВАШ ЗАКАЗ</h3>
+        <div id="checkoutItems"></div>
+        <div class="checkout-total">
+          <span>ИТОГО:</span>
+          <strong id="checkoutTotal">0 ₽</strong>
+        </div>
+      </div>
+
+      <button type="submit" class="btn btn-gold">
+        ПОДТВЕРДИТЬ ЗАКАЗ
+      </button>
+    </form>
+
+    <div id="orderSuccess" hidden>
+      <h3>СПАСИБО ЗА ЗАКАЗ!</h3>
+      <p>Ваш заказ успешно оформлен в демонстрационном режиме.</p>
+      <button type="button" id="finishOrder" class="btn btn-gold">
+        ЗАКРЫТЬ
+      </button>
+    </div>
+  </div>
+</div>
+
+<button class="cart-toggle" id="openCart" aria-label="Открыть корзину">
+  🛒 <span id="cartCount">0</span>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
+
